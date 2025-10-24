@@ -1,2 +1,3 @@
 This is the main branch
-this is feature 1 branch changes
+This is feature1 branch changes
+This is feature2 branch changes
